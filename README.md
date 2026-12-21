@@ -8,9 +8,10 @@ An intelligent online monitoring data analysis and diagnostic platform tailored 
 
 ---
 
-## 🌐 Live Demo & Sample Data
+## 🌐 Live Demo, Video & Sample Data
 
 - **Live Demo**: 👉 [https://power-agent.shinarofclark.com](https://power-agent.shinarofclark.com)
+- **Demo Video (2026-12-21)**: 👉 [video/power-data-analysis-agent-demo.mp4](./video/power-data-analysis-agent-demo.mp4)
 - **Sample Data Download**: 👉 [data/sample_data.csv](./data/sample_data.csv) (Download to test custom uploads, or click **"Use Sample Data"** directly inside the Demo web app)
 
 ### Sample Dataset Schema (`data/sample_data.csv`)
@@ -64,3 +65,20 @@ Produces actionable equipment status assessments, hidden risk analyses, and main
 ![AI Deep Diagnosis - Status & Risk](./image/4.png)
 
 ![AI Deep Diagnosis - Hidden Risks & Maintenance](./image/5.png)
+
+---
+
+## 🎬 Demo Video
+
+*Updated: 2026-12-21*
+
+A full walkthrough demonstrating the Power Data Analysis Agent — from uploading field monitoring data and AI header mapping, through automated cleaning and CNN/PINN envelope anomaly detection, to generating bilingual AI diagnostic reports and PDF exports.
+
+- 📥 **Watch / Download**: [video/power-data-analysis-agent-demo.mp4](./video/power-data-analysis-agent-demo.mp4) *(7.3 MB, MP4)*
+
+---
+
+## 📅 Updates
+
+- **2026-12-21** — Added the promotional walkthrough video ([video/power-data-analysis-agent-demo.mp4](./video/power-data-analysis-agent-demo.mp4)) and updated the README documentation.
+- **2026-12-18** — Initial showcase release with live demo deployment (`https://power-agent.shinarofclark.com`), sample dataset (`data/sample_data.csv`), and workflow screenshots.
